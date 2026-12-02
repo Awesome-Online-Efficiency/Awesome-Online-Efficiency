@@ -246,3 +246,7 @@ for networked thought.
     
     
 ......
+
+## Transcription
+
+* [Record to Notes](https://recordtonotes.com/) - Transcribe audio and video on your device in the browser, with no upload or signup on the free path.
