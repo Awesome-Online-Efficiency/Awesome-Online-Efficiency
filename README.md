@@ -204,6 +204,7 @@ for networked thought.
     </details>
     
 ## Media Tools
+* [LobbyClip](https://www.lobbyclip.com/) - Turn two photos into short AI duo videos; paid credit packs from US$4.99, with a limited once-per-Google-account trial.
 
 * [SubPlayer](https://subplayer.js.org/) - An online subtitle editor.
     <details>
